@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" class="h-screen mt-3">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="./script.js" defer></script>
+  </head>
+  <body class="mx-auto w-80 h-fit">
+    <h1 class="text-2xl font-bold">Shopping cart</h1>
+
+    <label for="item">Enter an item:</label>
+    <input type="text" id="item" class="border m-3"/>
+    <div>
+      <br />
+      <button id="btn-add" class="p-2 bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Add item</button>
+      <br />
+      <button id="btn-remove" class="mt-3 bg-red-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Remove Last Item</button>
+    </div>
+
+    <ul id="unordered-list" class="bg-gray-200 w-50 text-center mt-10 mx-auto p-5"></ul>
+  </body>
+</html>
